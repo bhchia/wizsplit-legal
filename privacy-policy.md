@@ -1,6 +1,6 @@
 # WizSplit: Split & Track Bills — Privacy Policy
 
-**Effective date:** 25 December 2026
+**Effective date:** 30 December 2026
 
 This policy explains what information WizSplit: Split & Track Bills ("WizSplit", "the app") uses, why, who receives it and the choices you have. WizSplit is made by **bitwigblazer**, the developer of WizSplit on Google Play ("we", "us"). We are the controller of the information described here.
 
@@ -33,13 +33,17 @@ ML Kit sends Google technical information, such as your device model, app versio
 
 When you tap **Share**, the app prepares a text summary of the split and hands it to the app you choose (for example, a messaging app). What you share, and with whom, is your choice. After you share, the text is handled by that app under its own terms and privacy policy, not by us. Check the names and amounts before sending.
 
-## 4. Crash reports (Firebase Crashlytics)
+## 4. Exchange rates
+
+If you have WizSplit Pro and add an expense in another currency, the app downloads the day's exchange rates from ExchangeRate-API. It downloads the full list of rates; your amounts, names and groups are not sent. Like any internet request, this lets the service see your device's IP address.
+
+## 5. Crash reports (Firebase Crashlytics)
 
 If the app crashes, **Firebase Crashlytics** (a Google service) sends us a crash report: the error and where in the code it happened, device model, operating system version, app version, the time, and a random installation identifier (not your name or advertising ID). Like any internet request, sending a report lets Google's servers see your device's IP address. We use crash reports only to find and fix bugs. Crash reports are kept for 90 days. We don't use Google Analytics. The app does not add your bills, the names you type or amounts to crash reports.
 
 **Legal basis (GDPR):** our legitimate interest in keeping the app working. See Firebase's privacy information: <https://firebase.google.com/support/privacy>
 
-## 5. Advertising
+## 6. Advertising
 
 WizSplit shows ads served by Google AdMob, and a free user may choose to watch a rewarded ad to unlock one export. To show ads, the Google Mobile Ads software on your phone and Google collect and use: your device's advertising ID, your approximate location (worked out from your IP address, not GPS), your interactions with ads (views and taps), and technical diagnostics such as crashes and performance. This information is shared with Google. Google may use it to choose ads, limit how often you see one, measure results and prevent fraud. See Google's information: <https://policies.google.com/technologies/ads>.
 
@@ -51,38 +55,38 @@ Under some US state laws, showing personalised ads may count as "sharing" person
 
 Buying WizSplit Pro removes the banner and full-screen ads.
 
-## 6. Who receives information
+## 7. Who receives information
 
-Google (Firebase Crashlytics) for crash reports (section 4); Google (AdMob) for ads (section 5); Google (ML Kit) for technical information when you scan a receipt (section 2); and the app you choose when you share a bill (section 3). We don't sell personal information. We may disclose information if the law requires it.
+Google (Firebase Crashlytics) for crash reports (section 5); Google (AdMob) for ads (section 6); Google (ML Kit) for technical information when you scan a receipt (section 2); ExchangeRate-API when it sends the day's exchange rates (section 4); and the app you choose when you share a bill (section 3). We don't sell personal information. We may disclose information if the law requires it.
 
-## 7. International transfers
+## 8. International transfers
 
 Google may process crash reports and ad data in the United States and other countries. Google relies on the EU–US Data Privacy Framework and the European Commission's Standard Contractual Clauses for transfers from the EEA, UK and Switzerland.
 
-## 8. How long information is kept
+## 9. How long information is kept
 
 - On your phone: until you delete it, clear the app's data or uninstall the app.
 - Crash reports: 90 days.
 - Ad data: kept by Google under its own retention rules (see <https://policies.google.com/technologies/retention>).
 
-## 9. Your rights
+## 10. Your rights
 
 Depending on where you live, you may have the right to access, correct, delete or get a copy of your personal information; to object to or restrict its use; to withdraw consent at any time (without affecting earlier use); and not to be treated differently for using these rights.
 
 Because we keep no account and no server copy of your bills, you can remove them yourself: delete a bill in the app, clear the app's data or uninstall it. For anything else, email us at **bitwigblazer@gmail.com**. We will reply within the time the law requires (usually 30 days). You may also complain to your local data protection authority.
 
-## 10. Children
+## 11. Children
 
 WizSplit is a general tool for adults and is not directed at children. We don't knowingly collect personal information from children under 13 (or the age set by local law, such as 16 in some EU countries). If you believe a child has given us information, contact us and we will delete what we can.
 
-## 11. Security
+## 12. Security
 
 Information on your phone is protected by Android's app storage, which other apps can't read. Crash reports and ad requests travel over encrypted connections (HTTPS).
 
-## 12. Changes
+## 13. Changes
 
 If we change this policy, we will update the effective date above and, for important changes, tell you in the app or on the app's store page.
 
-## 13. Contact
+## 14. Contact
 
 bitwigblazer — **bitwigblazer@gmail.com**. This address is also our data protection contact (for example under Singapore's PDPA).
